@@ -1,0 +1,55 @@
+{
+  "finished_utc": "2026-12-26 22:57 UTC",
+  "seed": 2026,
+  "reps": 3,
+  "n_buildings": 656,
+  "skipped": [
+    {
+      "building_id": "Eagle_assembly_Noel",
+      "skipped": "non-positive or constant consumption in the fit year"
+    },
+    {
+      "building_id": "Hog_assembly_Annemarie",
+      "skipped": "non-positive or constant consumption in the fit year"
+    },
+    {
+      "building_id": "Hog_assembly_Arlie",
+      "skipped": "non-positive or constant consumption in the fit year"
+    },
+    {
+      "building_id": "Hog_assembly_Una",
+      "skipped": "non-positive or constant consumption in the fit year"
+    },
+    {
+      "building_id": "Hog_parking_Joan",
+      "skipped": "non-positive or constant consumption in the fit year"
+    }
+  ],
+  "resamples": 2000,
+  "no_scores": {
+    "static": [
+      "Lamb_education_Renae",
+      "Lamb_education_Willetta"
+    ],
+    "rolling_refit": [
+      "Lamb_education_Renae",
+      "Lamb_education_Willetta"
+    ],
+    "drift_recal": [
+      "Lamb_education_Renae",
+      "Lamb_education_Willetta"
+    ],
+    "seasonal_naive": [
+      "Lamb_education_Renae",
+      "Lamb_education_Willetta"
+    ],
+    "towt_static": [
+      "Lamb_education_Renae",
+      "Lamb_education_Willetta"
+    ],
+    "towt_refit": [
+      "Lamb_education_Renae",
+      "Lamb_education_Willetta"
+    ]
+  }
+}

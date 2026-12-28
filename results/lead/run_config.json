@@ -1,0 +1,24 @@
+{
+  "finished_utc": "2026-12-26 22:57 UTC",
+  "seed": 2026,
+  "buildings": 106,
+  "dropped": {
+    "Moose_education_Abbie": "LEAD/BDG2 ratio 3.600"
+  },
+  "buildings_with_labeled_days": 103,
+  "labeled_days": 1049,
+  "labeled_days_6h": 479,
+  "normal_days": 25587,
+  "most_labeled_days_in_one_building": 57,
+  "uses": {
+    "Education": 50,
+    "Office": 28,
+    "Entertainment/public assembly": 10,
+    "Lodging/residential": 9,
+    "Services": 3,
+    "Public services": 2,
+    "Healthcare": 2,
+    "Parking": 1,
+    "Manufacturing/industrial": 1
+  }
+}

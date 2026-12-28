@@ -1,0 +1,9 @@
+data/*
+!data/README.md
+__pycache__/
+.pytest_cache/
+figures/
+# Large; run_main writes it again.
+results/main/injections.csv
+# Derived from LEAD1.0, whose repository states no license; run_lead writes it again.
+results/lead/per_building.csv

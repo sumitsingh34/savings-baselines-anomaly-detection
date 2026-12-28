@@ -1,0 +1,68 @@
+metric,method,estimate,lo,hi
+share_within_bounds_2016,static,0.8232,0.7942,0.8506
+median_cv_rmse_2016,static,0.0997,0.0936,0.105
+share_within_bounds_2017,static,0.4177,0.3811,0.4543
+median_cv_rmse_2017,static,0.1689,0.1582,0.1804
+warning_rate_clean,static,0.2279,0.2108,0.2457
+warning_rate_clean,rolling_refit,0.1396,0.1284,0.1506
+warning_rate_clean,drift_recal,0.1448,0.1322,0.1569
+warning_rate_clean,seasonal_naive,0.0427,0.0413,0.0441
+detection_at_warning,static,0.6159,0.6001,0.6317
+detection_at_warning,rolling_refit,0.6381,0.6227,0.6534
+detection_at_warning,drift_recal,0.6199,0.6025,0.6376
+detection_at_warning,seasonal_naive,0.5448,0.527,0.5632
+detection_at_budget_0.005,static,0.3167,0.2983,0.3352
+detection_at_budget_0.005,rolling_refit,0.3259,0.3064,0.3456
+detection_at_budget_0.005,drift_recal,0.3202,0.3009,0.3397
+detection_at_budget_0.005,seasonal_naive,0.3007,0.2809,0.3203
+detection_at_budget_0.01,static,0.3512,0.3323,0.3705
+detection_at_budget_0.01,rolling_refit,0.3679,0.3475,0.3876
+detection_at_budget_0.01,drift_recal,0.3561,0.3365,0.3762
+detection_at_budget_0.01,seasonal_naive,0.364,0.3442,0.3838
+detection_at_budget_0.02,static,0.4079,0.3889,0.4281
+detection_at_budget_0.02,rolling_refit,0.4347,0.4146,0.4551
+detection_at_budget_0.02,drift_recal,0.4179,0.3975,0.4391
+detection_at_budget_0.02,seasonal_naive,0.4487,0.4294,0.4676
+detection_at_budget_0.05,static,0.4952,0.4749,0.516
+detection_at_budget_0.05,rolling_refit,0.5457,0.5257,0.5669
+detection_at_budget_0.05,drift_recal,0.5198,0.4986,0.5419
+detection_at_budget_0.05,seasonal_naive,0.5787,0.5607,0.5975
+detection_at_budget_0.1,static,0.5659,0.5457,0.5871
+detection_at_budget_0.1,rolling_refit,0.6349,0.6161,0.6549
+detection_at_budget_0.1,drift_recal,0.6059,0.5859,0.6277
+detection_at_budget_0.1,seasonal_naive,0.6828,0.6658,0.6998
+detection_at_budget_0.005,rolling_refit - static,0.0092,0.0034,0.015
+detection_at_budget_0.005,drift_recal - static,0.0035,-0.0029,0.0097
+detection_at_budget_0.005,seasonal_naive - static,-0.0161,-0.0303,-0.0018
+detection_at_budget_0.005,drift_recal - rolling_refit,-0.0057,-0.0132,0.0016
+detection_at_budget_0.005,seasonal_naive - rolling_refit,-0.0253,-0.0388,-0.0118
+detection_at_budget_0.01,rolling_refit - static,0.0166,0.0107,0.0224
+detection_at_budget_0.01,drift_recal - static,0.0048,-0.0018,0.0111
+detection_at_budget_0.01,seasonal_naive - static,0.0128,-0.002,0.0273
+detection_at_budget_0.01,drift_recal - rolling_refit,-0.0118,-0.0195,-0.0044
+detection_at_budget_0.01,seasonal_naive - rolling_refit,-0.0039,-0.0176,0.0096
+detection_at_budget_0.02,rolling_refit - static,0.0267,0.021,0.0325
+detection_at_budget_0.02,drift_recal - static,0.0099,0.0029,0.0166
+detection_at_budget_0.02,seasonal_naive - static,0.0407,0.0257,0.0551
+detection_at_budget_0.02,drift_recal - rolling_refit,-0.0168,-0.0249,-0.009
+detection_at_budget_0.02,seasonal_naive - rolling_refit,0.014,0.0004,0.0273
+detection_at_budget_0.05,rolling_refit - static,0.0506,0.0442,0.0568
+detection_at_budget_0.05,drift_recal - static,0.0247,0.017,0.0321
+detection_at_budget_0.05,seasonal_naive - static,0.0836,0.0674,0.0994
+detection_at_budget_0.05,drift_recal - rolling_refit,-0.0259,-0.0349,-0.0169
+detection_at_budget_0.05,seasonal_naive - rolling_refit,0.033,0.0188,0.047
+detection_at_budget_0.1,rolling_refit - static,0.0691,0.0619,0.0763
+detection_at_budget_0.1,drift_recal - static,0.0401,0.0318,0.0477
+detection_at_budget_0.1,seasonal_naive - static,0.1169,0.1,0.1337
+detection_at_budget_0.1,drift_recal - rolling_refit,-0.029,-0.0383,-0.02
+detection_at_budget_0.1,seasonal_naive - rolling_refit,0.0479,0.0345,0.0614
+detection_at_warning,rolling_refit - static,0.0222,0.0141,0.0306
+detection_at_warning,drift_recal - static,0.004,-0.001,0.0089
+detection_at_warning,seasonal_naive - static,-0.071,-0.0855,-0.0566
+detection_at_warning,drift_recal - rolling_refit,-0.0182,-0.0288,-0.0077
+detection_at_warning,seasonal_naive - rolling_refit,-0.0933,-0.1034,-0.0837
+warning_rate_clean,rolling_refit - static,-0.0883,-0.0972,-0.08
+warning_rate_clean,drift_recal - static,-0.083,-0.0952,-0.0715
+warning_rate_clean,seasonal_naive - static,-0.1852,-0.2028,-0.1681
+warning_rate_clean,drift_recal - rolling_refit,0.0052,-0.0025,0.0128
+warning_rate_clean,seasonal_naive - rolling_refit,-0.0969,-0.1078,-0.086

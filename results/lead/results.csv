@@ -1,0 +1,81 @@
+measure,method,pct,lo,hi
+1% | any,static,16.492,12.387,20.831
+1% | any,drift_recal,16.301,11.671,21.279
+1% | any,towt_static,16.778,12.425,21.309
+1% | any,seasonal_naive,14.681,11.492,18.145
+1% | any,static - seasonal_naive,1.811,-1.744,5.519
+1% | any,drift_recal - seasonal_naive,1.621,-1.793,5.595
+1% | any,towt_static - seasonal_naive,2.097,-1.573,5.818
+1% | any,towt_static - static,0.286,-1.599,2.071
+1% | long,static,32.985,24.434,41.729
+1% | long,drift_recal,32.777,23.619,42.237
+1% | long,towt_static,33.612,24.935,42.225
+1% | long,seasonal_naive,29.436,21.66,37.74
+1% | long,static - seasonal_naive,3.549,-3.573,10.412
+1% | long,drift_recal - seasonal_naive,3.34,-3.371,11.112
+1% | long,towt_static - seasonal_naive,4.175,-3.148,10.779
+1% | long,towt_static - static,0.626,-2.445,3.777
+"1% | any, building mean",static,15.183,11.102,19.374
+"1% | any, building mean",drift_recal,14.723,10.493,18.972
+"1% | any, building mean",towt_static,14.759,10.557,19.002
+"1% | any, building mean",seasonal_naive,14.36,10.866,18.046
+"1% | any, building mean",static - seasonal_naive,0.823,-2.475,3.988
+"1% | any, building mean",drift_recal - seasonal_naive,0.363,-2.966,3.72
+"1% | any, building mean",towt_static - seasonal_naive,0.4,-2.986,3.537
+"1% | any, building mean",towt_static - static,-0.423,-1.889,0.922
+5% | any,static,23.737,19.021,28.642
+5% | any,drift_recal,25.167,20.311,30.261
+5% | any,towt_static,25.357,20.553,30.423
+5% | any,seasonal_naive,25.453,21.556,29.54
+5% | any,static - seasonal_naive,-1.716,-6.292,2.403
+5% | any,drift_recal - seasonal_naive,-0.286,-3.728,3.061
+5% | any,towt_static - seasonal_naive,-0.095,-4.264,3.973
+5% | any,towt_static - static,1.621,-0.915,4.408
+5% | long,static,44.259,36.013,53.036
+5% | long,drift_recal,46.555,36.687,56.141
+5% | long,towt_static,46.555,37.196,56.484
+5% | long,seasonal_naive,46.347,37.875,54.453
+5% | long,static - seasonal_naive,-2.088,-9.885,4.702
+5% | long,drift_recal - seasonal_naive,0.209,-5.452,5.857
+5% | long,towt_static - seasonal_naive,0.209,-7.022,6.652
+5% | long,towt_static - static,2.296,-1.701,7.042
+"5% | any, building mean",static,21.229,16.776,25.878
+"5% | any, building mean",drift_recal,21.655,16.918,26.47
+"5% | any, building mean",towt_static,23.403,18.754,28.154
+"5% | any, building mean",seasonal_naive,22.537,18.191,26.997
+"5% | any, building mean",static - seasonal_naive,-1.307,-4.974,1.918
+"5% | any, building mean",drift_recal - seasonal_naive,-0.881,-4.047,2.081
+"5% | any, building mean",towt_static - seasonal_naive,0.866,-2.883,4.516
+"5% | any, building mean",towt_static - static,2.174,0.238,4.2
+z2.5 | any,static,32.221,25.557,39.023
+z2.5 | any,drift_recal,27.073,20.951,33.168
+z2.5 | any,towt_static,26.215,20.711,31.989
+z2.5 | any,seasonal_naive,21.449,17.951,25.088
+z2.5 | any,static - seasonal_naive,10.772,4.823,17.207
+z2.5 | any,drift_recal - seasonal_naive,5.624,0.814,10.298
+z2.5 | any,towt_static - seasonal_naive,4.766,-0.29,10.282
+z2.5 | any,towt_static - static,-6.006,-9.731,-2.378
+z2.5 | long,static,48.852,37.322,60.901
+z2.5 | long,drift_recal,45.303,33.884,56.421
+z2.5 | long,towt_static,45.72,35.45,55.442
+z2.5 | long,seasonal_naive,40.084,31.785,48.042
+z2.5 | long,static - seasonal_naive,8.768,0.189,17.235
+z2.5 | long,drift_recal - seasonal_naive,5.219,-1.888,12.022
+z2.5 | long,towt_static - seasonal_naive,5.637,-3.071,13.377
+z2.5 | long,towt_static - static,-3.132,-8.411,1.593
+"z2.5 | any, building mean",static,31.383,25.479,37.423
+"z2.5 | any, building mean",drift_recal,23.733,18.703,28.744
+"z2.5 | any, building mean",towt_static,24.864,19.743,30.278
+"z2.5 | any, building mean",seasonal_naive,19.673,15.843,23.639
+"z2.5 | any, building mean",static - seasonal_naive,11.71,6.418,17.22
+"z2.5 | any, building mean",drift_recal - seasonal_naive,4.06,-0.055,8.055
+"z2.5 | any, building mean",towt_static - seasonal_naive,5.191,0.708,10.081
+"z2.5 | any, building mean",towt_static - static,-6.519,-9.3,-3.863
+z2.5 | normal,static,16.891,13.023,21.466
+z2.5 | normal,drift_recal,10.103,8.239,12.214
+z2.5 | normal,towt_static,9.587,6.675,13.024
+z2.5 | normal,seasonal_naive,4.635,4.191,5.098
+z2.5 | normal,static - seasonal_naive,12.256,8.318,16.827
+z2.5 | normal,drift_recal - seasonal_naive,5.468,3.546,7.637
+z2.5 | normal,towt_static - seasonal_naive,4.952,1.945,8.435
+z2.5 | normal,towt_static - static,-7.304,-9.703,-5.198

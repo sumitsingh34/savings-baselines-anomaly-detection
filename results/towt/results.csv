@@ -1,0 +1,77 @@
+metric,method,pct,lo,hi
+alert_rate,static,22.788,21.079,24.567
+alert_rate,rolling_refit,13.959,12.838,15.059
+alert_rate,drift_recal,14.483,13.217,15.693
+alert_rate,seasonal_naive,4.267,4.133,4.411
+alert_rate,towt_static,11.557,10.195,12.959
+alert_rate,towt_refit,7.572,6.714,8.468
+alert_rate,towt_static - static,-11.231,-12.533,-10.081
+alert_rate,towt_refit - towt_static,-3.986,-4.846,-3.203
+alert_rate,towt_refit - rolling_refit,-6.387,-7.124,-5.683
+alert_rate,towt_refit - seasonal_naive,3.305,2.454,4.192
+detect_z2.5,static,61.589,60.012,63.17
+detect_z2.5,rolling_refit,63.81,62.271,65.338
+detect_z2.5,drift_recal,61.992,60.248,63.761
+detect_z2.5,seasonal_naive,54.484,52.699,56.323
+detect_z2.5,towt_static,51.632,49.655,53.625
+detect_z2.5,towt_refit,54.705,52.942,56.445
+detect_z2.5,towt_static - static,-9.956,-10.779,-9.146
+detect_z2.5,towt_refit - towt_static,3.073,2.082,4.162
+detect_z2.5,towt_refit - rolling_refit,-9.105,-9.782,-8.462
+detect_z2.5,towt_refit - seasonal_naive,0.221,-0.908,1.32
+detect_0.5%,static,31.671,29.825,33.518
+detect_0.5%,rolling_refit,32.592,30.641,34.563
+detect_0.5%,drift_recal,32.022,30.094,33.973
+detect_0.5%,seasonal_naive,30.065,28.095,32.034
+detect_0.5%,towt_static,31.63,29.683,33.573
+detect_0.5%,towt_refit,32.941,30.999,35.028
+detect_0.5%,towt_static - static,-0.041,-0.697,0.619
+detect_0.5%,towt_refit - towt_static,1.312,0.58,2.007
+detect_0.5%,towt_refit - rolling_refit,0.349,-0.429,1.105
+detect_0.5%,towt_refit - seasonal_naive,2.876,1.713,4.114
+detect_1.0%,static,35.123,33.233,37.054
+detect_1.0%,rolling_refit,36.785,34.753,38.761
+detect_1.0%,drift_recal,35.606,33.652,37.618
+detect_1.0%,seasonal_naive,36.4,34.424,38.378
+detect_1.0%,towt_static,35.139,33.154,37.11
+detect_1.0%,towt_refit,36.943,34.888,39.066
+detect_1.0%,towt_static - static,0.016,-0.673,0.724
+detect_1.0%,towt_refit - towt_static,1.804,1.048,2.552
+detect_1.0%,towt_refit - rolling_refit,0.157,-0.649,0.913
+detect_1.0%,towt_refit - seasonal_naive,0.543,-0.743,1.841
+detect_2.0%,static,40.795,38.893,42.812
+detect_2.0%,rolling_refit,43.466,41.465,45.507
+detect_2.0%,drift_recal,41.787,39.753,43.912
+detect_2.0%,seasonal_naive,44.868,42.943,46.761
+detect_2.0%,towt_static,41.112,39.105,43.167
+detect_2.0%,towt_refit,43.894,41.822,45.974
+detect_2.0%,towt_static - static,0.318,-0.359,0.996
+detect_2.0%,towt_refit - towt_static,2.782,2.013,3.535
+detect_2.0%,towt_refit - rolling_refit,0.429,-0.394,1.186
+detect_2.0%,towt_refit - seasonal_naive,-0.973,-2.19,0.278
+detect_5.0%,static,49.516,47.493,51.602
+detect_5.0%,rolling_refit,54.575,52.569,56.695
+detect_5.0%,drift_recal,51.983,49.863,54.194
+detect_5.0%,seasonal_naive,57.873,56.066,59.755
+detect_5.0%,towt_static,51.335,49.325,53.424
+detect_5.0%,towt_refit,55.932,53.895,58.086
+detect_5.0%,towt_static - static,1.82,1.126,2.511
+detect_5.0%,towt_refit - towt_static,4.597,3.867,5.348
+detect_5.0%,towt_refit - rolling_refit,1.358,0.567,2.142
+detect_5.0%,towt_refit - seasonal_naive,-1.94,-3.16,-0.706
+detect_10.0%,static,56.587,54.573,58.708
+detect_10.0%,rolling_refit,63.492,61.606,65.486
+detect_10.0%,drift_recal,60.593,58.594,62.775
+detect_10.0%,seasonal_naive,68.282,66.581,69.976
+detect_10.0%,towt_static,58.714,56.747,60.725
+detect_10.0%,towt_refit,64.294,62.397,66.315
+detect_10.0%,towt_static - static,2.128,1.475,2.806
+detect_10.0%,towt_refit - towt_static,5.58,4.846,6.361
+detect_10.0%,towt_refit - rolling_refit,0.802,0.098,1.498
+detect_10.0%,towt_refit - seasonal_naive,-3.987,-5.204,-2.823
+within_bounds_2016,static,82.317,79.421,85.061
+within_bounds_2017,static,41.768,38.11,45.427
+within_bounds_2016,towt_static,76.22,73.018,79.268
+within_bounds_2017,towt_static,41.311,37.5,44.97
+within_bounds_2016,towt_static - static,-6.098,-8.079,-4.268
+within_bounds_2017,towt_static - static,-0.457,-1.829,0.762
